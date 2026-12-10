@@ -1,0 +1,22 @@
+cmake_minimum_required(VERSION 3.16)
+project(DueloDePuentes LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_CXX_EXTENSIONS OFF)
+
+find_package(PkgConfig REQUIRED)
+pkg_check_modules(SDL REQUIRED IMPORTED_TARGET sdl2 SDL2_image SDL2_ttf)
+
+add_library(modelo src/modelo/Catalogo.cpp src/modelo/Partida.cpp src/modelo/Perfil.cpp)
+target_include_directories(modelo PUBLIC src)
+add_library(controlador src/controlador/Controlador.cpp)
+target_link_libraries(controlador PUBLIC modelo)
+add_executable(duelo src/main.cpp src/vista/Vista.cpp)
+target_link_libraries(duelo PRIVATE controlador PkgConfig::SDL)
+target_compile_definitions(duelo PRIVATE RAIZ_PROYECTO="${CMAKE_CURRENT_SOURCE_DIR}" SDL_MAIN_HANDLED)
+
+enable_testing()
+add_executable(prueba_modelo pruebas/modelo.cpp)
+find_package(Threads REQUIRED)
+target_link_libraries(prueba_modelo PRIVATE controlador Threads::Threads)
+add_test(NAME reglas COMMAND prueba_modelo "${CMAKE_CURRENT_SOURCE_DIR}/recursos/personajes.txt")

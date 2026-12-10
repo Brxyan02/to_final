@@ -1,33 +1,12 @@
-# Credits and licenses
+# Autoría y procedencia
 
-## Code
-
-All source code: MIT license, see [LICENSE](LICENSE).
-
-## Art
-
-| What | Where | Source | License |
-|---|---|---|---|
-| Troops, towers, explosions, arrows, dynamite | `Assets/Art/ThirdParty/TinySwords` | [Tiny Swords](https://pixelfrog-assets.itch.io/tiny-swords) by Pixel Frog, "TS_old" (Update 010) download | CC0 |
-| Lancer sprites (optional, not in the repo) | `Assets/Art/ThirdParty/TinySwordsFreePack` | [Tiny Swords (Free Pack)](https://pixelfrog-assets.itch.io/tiny-swords) by Pixel Frog | Free to use, no redistribution. Download it yourself. |
-| Arena, menu and shop backgrounds, logo, play button, trophy, gear | `Assets/Art/Arena`, `Assets/Art/Branding` | AI-generated for the original class project | Project asset |
-| UI frames, buttons, icons, crowns, elixir drop, emotes, card portraits | `Assets/Art/UI`, `Assets/Art/Emotes`, `Assets/Art/Cards` | Drawn procedurally for this project (portraits are framed Tiny Swords sprites) | Same as the code |
-
-## Fonts
-
-| Font | License |
+| Parte | Procedencia |
 |---|---|
-| [Black Han Sans](https://fonts.google.com/specimen/Black+Han+Sans) | SIL Open Font License 1.1 (`Assets/Fonts/OFL.txt`) |
-| Liberation Sans (TextMesh Pro default) | SIL Open Font License 1.1 |
+| Referencia del juego | [Crash Royale](https://github.com/Hasan-Mustafa-Rizvi/crash-royale), de Hasan Mustafa Rizvi y colaboradores. De ahí viene la referencia para las mecánicas de cartas, torres y carriles. Se conserva la [licencia MIT](LICENSE) y el [detalle original de los créditos](referencia/unity/CREDITS.md). |
+| Proyecto en Unity y sus recursos | Conservados en `referencia/unity/`, junto con el README original y las licencias. No son trabajo del equipo del curso. |
+| Duelo de Puentes | Reimplementación en C++17/SDL2 preparada para esta adaptación con asistencia de IA. Usa interfaz, reglas implementadas en C++, fichas provisionales y sonidos sintetizados propios de esta versión. |
+| Tipografía de esta versión | Liberation Sans, tomada del repositorio de referencia. Copyright Google Corporation y Red Hat. [SIL Open Font License 1.1](recursos/fuentes/LiberationSans%20-%20OFL.txt). |
+| Bibliotecas | SDL2, SDL2_image y SDL2_ttf, instaladas en el sistema. |
+| Apuntes | Material docente del curso de Tecnología de Objetos. Se consultó para diseñar los ejemplos; no forma parte del juego. |
 
-## Audio
-
-| What | Source |
-|---|---|
-| All sound effects in `Assets/Audio/SFX` | Synthesized for this project (same license as the code) |
-| Music | Not included. See `Assets/Audio/Music/README.md`. |
-
-## Trademark
-
-Crash Royale is a fan-made parody. It is not affiliated with, endorsed by or connected to Supercell.
-Clash Royale is a trademark of Supercell.
+Cuando incorporen personajes del equipo, registren aquí el **nombre del personaje, archivo, autor y permiso de uso**. Los seis personajes actuales son provisionales; no se atribuye arte pendiente a ningún integrante.

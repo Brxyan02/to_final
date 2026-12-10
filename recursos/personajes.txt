@@ -1,0 +1,8 @@
+# ID estable | nombre | coste de energía | vida | daño | velocidad | alcance | estilo | RGB | archivo PNG
+# Velocidad y alcance se miden sobre un carril de longitud 100.
+0|Bastión|4|160|14|6|4|contacto|378DA8|bastion.png
+1|Centella|2|58|10|13|4|contacto|E3A441|centella.png
+2|Vigía|3|62|12|9|15|distancia|906ADB|vigia.png
+3|Guía|3|92|16|9|5|contacto|4EAE86|guia.png
+4|Cometa|5|80|24|8|19|distancia|D36882|cometa.png
+5|Coloso|5|230|20|5|5|contacto|A87552|coloso.png
